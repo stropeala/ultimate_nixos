@@ -32,9 +32,9 @@
 
       # alternative gc
       programs.nh = {
-        enable = false; # plasma taskbar icons bug is the worst thing ever!!
+        enable = true;
         clean = {
-          enable = true;
+          enable = false; # plasma taskbar icons bug is the worst thing ever!!
           dates = "weekly";
           extraArgs = "--keep 3";
         };

@@ -61,10 +61,6 @@
               pkg = pkgs.obsidianThemes.catppuccin;
               enable = true;
             }
-            {
-              pkg = pkgs.obsidianThemes.obsidianite;
-              enable = false;
-            }
           ];
 
           #====  core plugins

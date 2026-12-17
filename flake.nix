@@ -3,13 +3,13 @@
 
   inputs = {
     #========  SYSTEM
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs_UNSTABLE.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     #========  APPS
     # Home Manager
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
