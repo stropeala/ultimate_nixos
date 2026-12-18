@@ -36,7 +36,11 @@ in
         kdePackages.kcalc
       ];
 
-      environment.plasma6.excludePackages = [ pkgs.kdePackages.discover ];
+      programs.kde-pim.enable = false;
+      environment.plasma6.excludePackages = [
+        pkgs.kdePackages.discover
+        pkgs.kdePackages.elisa
+      ];
 
       environment.sessionVariables = {
         XCURSOR_THEME = cursor_theme_name;
